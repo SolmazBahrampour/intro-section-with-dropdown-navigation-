@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- displays site properly based on user's device -->
+
+    <link rel="icon" type="image/png" sizes="32x32" href="./images/favicon-32x32.png">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Epilogue:wght@500;700&display=swap" rel="stylesheet">
+      
+    <title>Frontend Mentor | Intro section with dropdown navigation</title>
+    
+  </head>
+  <body>
+    <nav>
+      <div class="nav-left">
+        <img src="images/logo.svg" class="logo">
+
+        <div class="menu-open">
+          <div class="menu-icon"></div>
+        </div>
+        
+        <div class="list js-list">
+          <ul>
+            <li><button class="js-features"><a href="#">Features</a><img src="images/icon-arrow-down.svg" alt="icon-arrow-down"></button></li>
+            <li><button class="js-company"><a href="#">Company</a><img src="images/icon-arrow-down.svg" alt="icon-arrow-down"></button></li>
+            <li><button><a href="#">Careers</a></button></li>
+            <li><button><a href="#">About</a></button></li>
+          </ul>
+
+          <div class="nav-left-mobile">
+            <div><a href="#">Login</a></div>
+            <div><button>Register</button></div>
+          </div>
+
+          <div class="menu-close">
+            <div class="close-icon"></div>
+          </div>
+        </div>
+
+       
+
+        <div class="menu-list1">
+          <div><img src="images/icon-todo.svg" alt="icon-todo">Todo List</div>
+          <div><img src="images/icon-calendar.svg" alt="icon-calendar"><span>Calender</span></div>
+          <div><img src="images/icon-reminders.svg" alt="icon-reminders"><span>Reminders</span></div>
+          <div><img src="images/icon-planning.svg" alt="icon-planning"><span>Planning</span></div>
+        </div>
+        <div class="menu-list2">
+          <div>History</div>
+          <div>Our Team</div>
+          <div>Blog</div>
+        </div>
+      </div>
+
+      <div class="nav-right">
+        <a href="#">Login</a>
+        <button>Register</button>
+      </div>
+    </nav>
+
+
+    <main>
+      <diV class="container">
+        <div class="left-side">
+          <h1>Make <br>remote work</h1>
+          <p>Get your team in sync, no matter your location. Streamline processes,
+            create team rituals, and watch productivity soar.</p>
+          <button>Learn more</button>  
+          <div class="clients">
+            <img src="images/client-databiz.svg" alt="client-databiz">
+            <img src="images/client-audiophile.svg" alt="client-audiophile">
+            <img src="images/client-meet.svg" alt="client-meet">
+            <img src="images/client-maker.svg" alt="client-maker">
+          </div>
+        </div>
+
+        <div class="right-side">
+          <img src="images/image-hero-desktop.png" alt="image-hero-desktop" class="hero-desktop">
+          <img src="images/image-hero-mobile.png" alt="image-hero-mobile" class="hero-mobile">
+        </div>
+      </diV>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
